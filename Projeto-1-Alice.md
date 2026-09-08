@@ -72,3 +72,5 @@ O projeto foi construído no **Alice 3**, explorando os principais fundamentos d
 ### Controle de Fluxo
 * **`Do in order`:** Estrutura sequencial que coordena a ordem cronológica estrita da animação (diálogos, ajustes de atmosfera, falhas no motor e encerramento com afastamento da câmera).
 
+LINK VIDEO YT: https://youtu.be/iygff1jpfg8
+
